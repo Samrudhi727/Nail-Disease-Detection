@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Model checkpoints (large files)
+*.pth
+*.h5
+*.ckpt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# System files
+.DS_Store
